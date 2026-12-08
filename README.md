@@ -10,7 +10,7 @@ the effect on the air conditioner over a 24 h day.
 The predictions come from a neural-network surrogate trained on 3D transient CFD simulations
 (ANSYS Fluent) carried out as a B.Tech project.
 
-**Open the tool:** open `index.html` in any modern browser (no installation needed).
+**Open the tool:** open `PCM_Duct_Design_Tool.html` in any modern browser (no installation needed).
 
 B.Tech project (2026–27), Department of Mechanical Engineering, COEP Technological University, Pune.
 Guide: Dr. M. J. Sable.
